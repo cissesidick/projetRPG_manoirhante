@@ -14,7 +14,7 @@ def show_credits():
     print("========== CRÉDITS ==========")
     print("Projet Python - Le Manoir Hanté")
     print()
-    print("Ali Traore : menu et exploration (main.py, exploration.py)")
+    print("Issa Coulibaly : menu et exploration (main.py, exploration.py)")
     print("NOM DU BINÔME : données, joueur et fantômes (donnees.py, outils.py, joueur.py, fantome.py)")
     print("=============================")
 
@@ -35,6 +35,5 @@ def main():
             running = False
         else:
             print("Choix invalide : tape 1, 2 ou 3.")
-
 
 main()
