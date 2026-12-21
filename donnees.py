@@ -1,6 +1,6 @@
-PIECE_DEPART = "Hall"
-PIECE_SURE = "Hall"
-PIECE_SORTIE = "Vestibule"
+PIECE_DEPART = "hall"
+PIECE_SURE = "hall"
+PIECE_SORTIE = "vestibule"
 PEUR_MAX = 100
 CHANCE_FANTOME = 40
 PEUR_FUITE = 10
@@ -10,65 +10,65 @@ CALME_HALL = 5
 OBJETS_UTILISABLES = ["Bougie", "Tisane"]
 
 PIECES = {
-    "Chaufferie": {
+    "chaufferie": {
         "description": "Une vieille chaudière gronde dans le noir.",
-        "sorties": ["Hall", "Cave"],
+        "sorties": ["hall", "cave"],
         "verrou": None,
         "objet": None,
     },
-    "Cave": {
+    "cave": {
         "description": "Il fait noir et humide. Quelque chose respire dans le coin.",
-        "sorties": ["Chaufferie"],
+        "sorties": ["chaufferie"],
         "verrou": "Clé de la cave",
         "objet": "Clé de la porte",
     },
 
-    "Hall": {
+    "hall": {
         "description": "L'entrée du manoir. La porte s'est refermée derrière toi... Un escalier monte et descend.",
-        "sorties": ["Salon", "Cuisine", "Couloir", "Chaufferie"],
+        "sorties": ["salon", "cuisine", "couloir", "chaufferie"],
         "verrou": None,
         "objet": None,
     },
-    "Salon": {
+    "salon": {
         "description": "Des portraits te fixent du regard... leurs yeux bougent.",
-        "sorties": ["Hall", "Vestibule"],
+        "sorties": ["hall", "vestibule"],
         "verrou": None,
         "objet": "Bougie",
     },
-    "Cuisine": {
+    "cuisine": {
         "description": "Des casseroles s'entrechoquent toutes seules.",
-        "sorties": ["Hall", "Garage"],
+        "sorties": ["hall", "garage"],
         "verrou": None,
         "objet": "Tisane",
     },
-    "Garage": {
+    "garage": {
         "description": "Une vieille voiture couverte de poussière.",
-        "sorties": ["Cuisine"],
+        "sorties": ["cuisine"],
         "verrou": None,
         "objet": "Bougie",
     },
-    "Vestibule": {
+    "vestibule": {
         "description": "La grande porte du manoir s'ouvre... L'air frais de la nuit ! Tu es dehors !",
-        "sorties": ["Salon"],
+        "sorties": ["salon"],
         "verrou": "Clé de la porte",
         "objet": None,
     },
 
-    "Couloir": {
+    "couloir": {
         "description": "Un long couloir. Les tableaux sont tous de travers.",
-        "sorties": ["Hall", "Bibliothèque", "Chambre"],
+        "sorties": ["hall", "bibliothèque", "chambre"],
         "verrou": None,
         "objet": None,
     },
-    "Bibliothèque": {
+    "bibliothèque": {
         "description": "Des livres tombent tout seuls des étagères.",
-        "sorties": ["Couloir"],
+        "sorties": ["couloir"],
         "verrou": None,
         "objet": "Tisane",
     },
-    "Chambre": {
+    "chambre": {
         "description": "Un lit à baldaquin. Les rideaux bougent sans vent.",
-        "sorties": ["Couloir"],
+        "sorties": ["couloir"],
         "verrou": None,
         "objet": "Clé de la cave",
     },
@@ -79,6 +79,12 @@ FANTOMES = {
     3: {"nom": "Dame blanche", "description": "Une femme en robe blanche, les yeux vides, glisse vers toi.", "peur": 30, "cachette": 30, "bougie": 50},
 }
 NIVEAU_FANTOME_MAX = 3
+
+GHOSTS = [
+    {"name": "Petit esprit", "level": 1, "hp": 20, "attack": 8, "defense": 2, "xp": 10},
+    {"name": "Spectre hurlant", "level": 2, "hp": 30, "attack": 12, "defense": 4, "xp": 20},
+    {"name": "Dame blanche", "level": 3, "hp": 30, "attack": 13, "defense": 4, "xp": 30},
+]
 
 BOSS = {
     "nom": "Le maître du manoir",
@@ -97,6 +103,12 @@ BOSS = {
     "phrase_resiste": "Tu oses me tenir tête ?!",
     "phrase_fuite": "Cours, petit humain... Je t'attendrai ici.",
     "phrase_defaite": "Non... pas maintenant... pas après tant de siècles...",
+    "name": "Le maître du manoir",
+    "level": 4,
+    "hp": 40,
+    "attack": 12,
+    "defense": 4,
+    "xp": 100,
 }
 PEUR_RESISTANCE_RATEE = 20
 
