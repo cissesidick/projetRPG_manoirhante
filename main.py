@@ -15,7 +15,7 @@ def show_credits():
     print("Projet Python - Le Manoir Hanté")
     print()
     print("Issa Coulibaly : menu et exploration (main.py, exploration.py)")
-    print("NOM DU BINÔME : données, joueur et fantômes (donnees.py, outils.py, joueur.py, fantome.py)")
+    print("Cisse Sidick : données, joueur et fantômes (donnees.py, outils.py, joueur.py, fantome.py)")
     print("=============================")
 
 
